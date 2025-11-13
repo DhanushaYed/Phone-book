@@ -1,0 +1,2 @@
+Name : Alice----Type : Home----Phone Number : 12345
+Name : Bob----Type : Office----Phone Number : 23456
